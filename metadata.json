@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "Asistente de inteligencia artificial conversacional con razonamiento ajustable, búsqueda web con fuentes, análisis de archivos y voz.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
